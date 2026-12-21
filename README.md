@@ -5,13 +5,15 @@
 We answer the question of Maity, Padmanabhan and Korepin (arXiv:2611.39620v1, Sec. V, pp. 11–12) affirmatively by constructing a strongly fragmented spin-1 chain for which one fixed on-site similarity makes the bond *-algebra full at every length L ≥ 2. Before the transformation the largest sector has dimension binomial(L, floor(L/2)) for L ≥ 3. We give a finite rank test for arbitrary bonds. For bonds with one Jordan block per eigenvalue, complete removal at all lengths starting at two is possible exactly when the bond fails to commute with the site flip.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25476188](https://doi.org/10.5281/zenodo.25476188)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25476187](https://doi.org/10.5281/zenodo.25476187)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [maity-padmanabhan-korepin-2026-removal-of-fragmentation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/maity-padmanabhan-korepin-2026-removal-of-fragmentation?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Removing orthogonal fragmentation by on-site similarity: An answer to Maity, Padmanabhan and Korepin. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/maity-padmanabhan-korepin-2026-removal-of-fragmentation?version=2
+Haobo Ma, Wenlin Zhang (2026). Removing orthogonal fragmentation by on-site similarity: An answer to Maity, Padmanabhan and Korepin. Mathesis, version 2. https://doi.org/10.5281/zenodo.25476188
 
 ## Statement progress
 
