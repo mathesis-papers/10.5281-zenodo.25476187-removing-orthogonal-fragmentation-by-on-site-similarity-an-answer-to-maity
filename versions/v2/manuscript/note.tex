@@ -1,0 +1,337 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Removing orthogonal fragmentation by on-site similarity: An answer to Maity, Padmanabhan and Korepin},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Spin chains; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Removing orthogonal fragmentation by on-site similarity\\[3pt]
+\large An answer to Maity, Padmanabhan and Korepin}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the question of Maity, Padmanabhan and Korepin
+(arXiv:2611.39620v1, Sec.~V, pp.~11--12) affirmatively by constructing a
+strongly fragmented spin-1 chain for which one fixed on-site similarity
+makes the bond $*$-algebra full at every length $L\ge2$.
+Before the transformation the largest sector has dimension
+$\binom{L}{\lfloor L/2\rfloor}$ for $L\ge3$.
+We give a finite rank test for arbitrary bonds. For bonds with one Jordan
+block per eigenvalue, complete removal at all lengths starting at two
+is possible exactly when the bond fails to commute with the site flip.
+\end{abstract}
+
+\section{The question}
+
+\emph{Can an on-site similarity remove fragmentation altogether, even to the
+point that the transformed bond $*$-algebra acts irreducibly on the full
+Hilbert space?} Maity, Padmanabhan and Korepin pose this question
+in \cite[v1, Sec.~V, p.~11]{MPK}. Their two integrable examples retain frozen states
+under every such similarity \cite[v1, Appendix C\,2]{MPK}. We give a different bond for which the answer
+is yes. The key is that a change of basis can make a single eigenline
+nonorthogonal to all the others.
+
+Let $W=\mathbb C^d$ with its usual inner product, $d\ge2$. Write
+$b_j$ for $b\in\operatorname{End}(W\otimes W)$ acting on sites $j,j+1$
+and as the identity elsewhere. For the open chain with Hamiltonian
+$H_L(b)=\sum_{j=1}^{L-1}b_j$, use the bond algebra and commutant
+framework of \cite[pp.~4--5]{MM} with the adjoint convention of
+\cite[Eq.~(19)]{MPK}. The bond algebra is
+\[
+ \mathcal B_L(b)=\operatorname{alg}_{\mathbb C}
+ \{I,b_j,b_j^\dagger:1\le j<L\}\subseteq\operatorname{End}(W^{\otimes L}).
+\]
+A sector is a minimal nonzero subspace invariant under this algebra.
+Its orthogonal projection is a minimal nonzero projection commuting
+with all bonds and their adjoints. For invertible $G$ put
+$b^G=(G\otimes G)b(G\otimes G)^{-1}$. Then $G^{\otimes L}$ conjugates
+every $b_j$ to $(b^G)_j$ and transports their common invariant subspaces.
+The inner product stays fixed, so the transported subspaces need no
+longer reduce the bonds.
+
+Fullness at length two suffices for every length $L\ge2$. Indeed, each
+edge then supplies arbitrary matrix units on either endpoint, whose products
+give all word matrix units.
+
+\paragraph{A diagonal example.}
+Take any diagonal bond with $d^2$ distinct entries in the product basis.
+Each word is distinguished by its list of adjacent pairs, so the sectors
+are lines. Set $G e_0=e_0$ and $G e_i=e_0+e_i$ for $1\le i<d$, where
+$e_i$ are the standard basis vectors. The normalized columns are the states
+of Baldwin, Kalev and Deutsch \cite[Eq.~(21)]{BKD}. All their pairwise
+overlaps are nonzero, hence so are those of the two-site product vectors.
+By interpolation, the transformed bond generates the spectral idempotent
+$E$ of each eigenline. Then $EE^\dagger$ is a positive multiple of the
+orthogonal projection onto that line. Products of two such projections
+give nonzero multiples of every outer product of the eigenbasis vectors,
+which span the full matrix algebra. This is the complete-graph case of
+the overlap criterion of Mayer and Knill \cite[Appendix A, Prop.~3]{MK}.
+We next give a chain with exponentially large sectors before conjugation.
+
+\section{A spin-1 chain}
+
+Take $d=3$ and write $|ab\rangle$ for the standard basis in lexicographic
+order with $a,b\in\{0,1,2\}$. Set
+\[
+\begin{aligned}
+ h&=\operatorname{diag}(1,3,7,15,1,31,63,127,255)\\
+  &\qquad -|00\rangle\langle11|-|11\rangle\langle00|,
+\end{aligned}
+\qquad
+G=\begin{pmatrix}1&1&1\\0&1&0\\0&0&1\end{pmatrix}.
+\]
+
+\begin{theorem}\label{thm:main}
+On the open spin-1 chain of length $L\ge2$, the Hermitian bond $h$ displayed above gives at least $2^L$ pairwise
+orthogonal sectors and every sector has dimension at most $2^L$. The largest
+dimension is $1$ for $L=2$ and $\binom{L}{\lfloor L/2\rfloor}$ for $L\ge3$.
+For the displayed on-site map $G$, $\mathcal B_L(h^G)=\operatorname{End}((\mathbb C^3)^{\otimes L})$.
+\end{theorem}
+
+\begin{proof}
+The eigenvectors of $h$, in order of increasing eigenvalue, are
+\[
+ |00\rangle+|11\rangle,\quad |00\rangle-|11\rangle,\quad
+ |01\rangle,\ |02\rangle,\ |10\rangle,\ |12\rangle,\ |20\rangle,\ |21\rangle,\ |22\rangle.
+\]
+The eigenvalues are $0,2,3,7,15,31,63,127,255$. This proves the assertion
+about the original two-site sectors. Each spectral projection is a
+polynomial in $h$ by interpolation. In particular the projections onto
+left or right letter $2$ are sums of these projections. On the chain
+this puts the test for $2$ at each site in $\mathcal B_L(h)$. This pattern decomposition parallels
+Padmanabhan and Korepin \cite[Eq.~(15), Theorem III.1]{PK}, where
+inactive sites are local zero modes. Here the diagonal energies on pairs
+containing $2$ can be nonzero. The tests commute with every bond since the only move is $00\leftrightarrow11$.
+Their joint projections are therefore central, so each sector lies in one
+pattern of positions occupied by $2$. There are $2^L$ nonempty patterns,
+each of dimension at most $2^L$. Each contains a sector by minimizing
+the dimension of a nonzero reducing subspace. The largest sector fraction
+is thus at most $(2/3)^L$.
+
+\smallskip
+\noindent\emph{Exact dimensions.}
+Suppose $L\ge3$. On each edge the algebra distinguishes each ordered
+pair except that $00$ and $11$ share a diagonal test, the sum of the
+first two spectral projections. If any pair is distinguished individually,
+its letters determine the rest of the word by propagation across the
+shared tests, which impose equality. Products of the diagonal tests
+thus isolate every word except the two constant binary words. To separate
+these, let $P$ project onto $110\cdots0$, already isolated. Then
+$h_1 P h_1$ is the outer product of the difference of that word and
+$0^L$ with itself. Compressing by the joint test for the two constant words
+gives the projection onto $0^L$, and subtraction gives the other.
+
+Sandwiching a bond between word projections gives a matrix unit up to
+sign for each allowed move. Products along paths give all matrix units
+in each connected component, and every generator preserves each component.
+Hence the components are exactly the sectors. Within each maximal binary
+interval complement the bits at even sites, as in the binary pair-flip model of Caha and Nagaj \cite[Sec.~4, Eqs.~(21)--(22)]{CN}. A move now swaps unlike
+neighbors, so all words with a fixed number $k$ of ones on an interval of
+length $r$ are connected by adjacent swaps. The sector dimension is the
+product of $\binom{r}{k}$ over intervals. Choosing the positions of the
+ones embeds these choices in the subsets of $L$ sites of the prescribed
+total size. The resulting bound by the central binomial coefficient is
+attained on one interval of length $L$.
+
+\smallskip
+\noindent\emph{After similarity.}
+Let $v_i$ be the nine displayed eigenvectors after applying $G\otimes G$,
+starting at $i=0$, and let $w_i^\dagger v_j=\delta_{ij}$ define the dual
+basis. Since $G$ sends the basis vectors to $|0\rangle$,
+$|0\rangle+|1\rangle$, $|0\rangle+|2\rangle$, we get
+\[
+ (v_0^\dagger v_i)_{i=0}^8=(7,-3,3,2,3,3,2,3,2).
+\]
+The spectral idempotents $E_i=v_iw_i^\dagger$ are polynomials in $h^G$.
+Thus $\mathcal B_2(h^G)$ contains
+\[
+ E_i^\dagger E_0 E_0^\dagger E_j
+ =(v_i^\dagger v_0)\|w_0\|^2(v_0^\dagger v_j)\,w_iw_j^\dagger .
+\]
+All coefficients are nonzero. The outer products span the full algebra
+since the $w_i$ form a basis. The edge argument of Section~1 proves fullness at all lengths. The only orthogonal projections commuting with all matrix units are $0$ and $I$.
+\end{proof}
+
+\begin{corollary}\label{ring}
+On the spin-1 ring of length $L\ge3$ with the bond $h$ of Section~2
+and the additional ordered edge $(L,1)$, there are at least $2^L$
+orthogonal sectors. The largest dimension is $\binom{L}{L/2}$ for
+even $L$ and $2^{L-1}$ for odd $L$. The bond $h^G$ of Section~2
+generates the full ring algebra with its translates and their adjoints.
+\end{corollary}
+\begin{proof}
+The open edges already supply the word projections before similarity
+and the full algebra afterwards. The occupation tests remain central.
+With any $2$ present we can cut there and use the interval formula,
+giving dimension at most $2^{L-1}$ and at most the central binomial
+coefficient. Without a $2$, complement the even sites. For even $L$
+the closing move is again a swap. For odd $L$ it replaces equal end bits
+by their complements, changing the weight by two. Interior swaps connect
+each weight class and can place two zeros at the ends whenever the weight
+is at most $L-2$. Thus the components are precisely the two parity classes,
+each of size $2^{L-1}$. The matrix-unit argument again identifies the sectors.
+\end{proof}
+
+\section{Which bonds admit complete removal?}
+
+Maity, Padmanabhan and Korepin \cite[v1, Sec.~V, pp.~11--12]{MPK}
+also seek to determine \emph{which strongly fragmented Hamiltonians admit an
+on-site similarity that removes orthogonal fragmentation completely}.
+We require one uniform map and every open length starting at two.
+This convention makes the question local. It includes nonnormal bonds,
+even with repeated eigenvalues.
+
+\begin{theorem}\label{rank}
+Let $b$ be any complex matrix on $W\otimes W$, $W=\mathbb C^d$, $d\ge2$.
+For a Hermitian $A$ on $W$, put $M=A\otimes A$ and define on pairs
+of complex $d^2$-square matrices the complex linear map
+\[
+ T_A(X,Y)=([X,b],[Y,b^\dagger],MX-YM),\qquad [X,b]=Xb-bX.
+\]
+Some invertible on-site $G$ makes the open bond $*$-algebra of
+$(G\otimes G)b(G\otimes G)^{-1}$ full at every length $L\ge2$
+if and only if $T_A$ has rank $2d^4-1$ over the rational function field
+over $\mathbb C$ in the $d^2$ real coordinates of $A$.
+In that case the successful $G$ form an open dense set in
+$\mathrm{GL}_d(\mathbb C)$.
+\end{theorem}
+
+\begin{proof}
+Take $A=G^\dagger G$ and $S=G\otimes G$. Conjugating the two generators
+back by $S$ gives $b$ and $M^{-1}b^\dagger M$.
+Their common commutant identifies with $\ker T_A$ by
+$X\mapsto(X,MXM^{-1})$. By the finite-dimensional double commutant
+theorem, the unital $*$-algebra of the transformed bond
+is full exactly when this kernel is the line through $(I,I)$.
+Section~1 then gives all lengths. Since this line always lies in the
+kernel, the stated rank is equivalent to a nonzero minor of that size.
+Such a polynomial cannot vanish throughout the open positive cone.
+Every positive definite $A$ occurs by taking its positive square root,
+so the minor remains a nonzero polynomial in real coordinates of $G$
+after substitution. Its nonvanishing set is open dense, and the union
+over all such minors is precisely the successful set.
+\end{proof}
+
+\begin{corollary}\label{thm:flip}
+Let $b$ on $\mathbb C^d\otimes\mathbb C^d$, $d\ge2$, have one Jordan
+block per distinct eigenvalue. There exists an invertible $G$ making the bond
+$*$-algebra of $(G\otimes G)b(G\otimes G)^{-1}$ full at every open
+length $L\ge2$ if and only if $bF\ne Fb$, where $F(x\otimes y)=y\otimes x$.
+\end{corollary}
+\begin{proof}
+If $b$ commutes with the flip $F$, so does every transform. Both parity
+spaces then reduce it at length two. Otherwise one generalized eigenspace
+$U$ contains a vector $u$ with nonzero components of both parities.
+Indeed, a subspace consisting of parity vectors lies in one parity space
+by taking sums. If every generalized eigenspace lay in one parity space,
+$F$ would act by scalars on the summands and commute with $b$.
+
+Write $W=\mathbb C^d$. We claim that for every nonzero $v$ the function
+\[
+ f_v(A)=u^\dagger(A\otimes A)v
+\]
+is nonzero for some positive definite Hermitian $A$. If it vanished on
+this open cone in the real space of Hermitian matrices, its polynomial
+in the coordinates of a real Hermitian basis would vanish identically.
+The same basis spans all complex matrices over $\mathbb C$, so $f_v$
+would vanish on every complex matrix.
+
+To rule this out, let $R,S$ range over matrix units on $W$. Polarizing
+$A\otimes A$ gives $R\otimes S+S\otimes R$. These span every operator
+commuting with $F$, since averaging an arbitrary operator with its
+conjugate by $F$ projects onto precisely that space. Choose a parity
+in which $v$ has nonzero component $v_\pm$. Then $u_\pm v_\pm^\dagger$
+commutes with $F$, yet its matrix element between $u$ and $v$ is
+$\|u_\pm\|^2\|v_\pm\|^2>0$. This proves the claim.
+
+Choose one nonzero $v$ from each other generalized eigenspace. The product
+of these finitely many nonzero polynomials is nonzero, so some
+$A=G^\dagger G>0$ makes every overlap nonzero. Any reducing projection
+for the transformed bond preserves each transformed generalized eigenspace.
+On each it is zero or the identity, since a splitting into range and kernel
+would split a single Jordan block into two invariant direct summands, each
+containing an eigenvector. Orthogonality forces the same choice on every
+summand as on $(G\otimes G)U$. Thus the commutant is scalar, since a
+nonscalar $*$-closed commutant would contain a nonscalar Hermitian matrix
+and a nontrivial spectral projection. This proves fullness as above.
+\end{proof}
+
+\begin{corollary}
+For a two-site bond $b$ on $\mathbb C^d\otimes\mathbb C^d$, $d\ge2$,
+if $\dim\ker(b-\lambda I)>d^2/2$ for some $\lambda$, no uniform
+on-site similarity gives fullness at all open lengths $L\ge2$.
+\end{corollary}
+\begin{proof}
+After similarity the eigenspace and the adjoint eigenspace for
+$\bar\lambda$ still have the same dimension exceeding half the total.
+Their intersection contains a reducing line at length two.
+\end{proof}
+Thus failure to commute with the flip alone does not suffice in general.
+For instance $|00\rangle\langle01|$ fails to commute with $F$ and has
+nullity $d^2-1$. The frozen-state bound of \cite[v2, Appendix D\,2]{MPK}
+for the authors' lifts gives a stronger obstruction at every length.
+
+\begingroup\raggedright
+\paragraph{Lean coverage.}
+In the namespace \texttt{D5.S3.Quantum.SpinChains.MaitySimilarity},
+\href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Quantum/SpinChains/MaitySimilarityLocal.lean}{\texttt{MaitySimilarityLocal.lean}}
+proves local fullness (\texttt{transformed\_bond\_algebra}) and the two
+central occupation tests (\texttt{original\_left\_central} and
+\texttt{original\_right\_central}).
+The declaration \texttt{result} in
+\href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Quantum/SpinChains/MaitySimilarity.lean}{\texttt{MaitySimilarity.lean}}
+proves Hermiticity, invertibility and bond conjugation, the open-chain
+exponential bounds, fullness and the projection conclusion.
+The diagonal example, exact sector dimensions and results on rings and
+general bonds have written proofs here. The accompanying integer calculation
+checks the spin-1 matrices and enumerates move components for open chains
+and rings of lengths $3$ through $8$.\par
+\endgroup
+
+\begin{thebibliography}{9}
+\bibitem{MPK} S. Maity, P. Padmanabhan and V. Korepin,
+\emph{Inequivalent Hilbert space fragmentations from locally similar Hamiltonians}
+(2026). \href{https://arxiv.org/pdf/2611.39620v1}{arXiv:2611.39620v1},
+Eq.~(19), p.~3 and Sec.~V, pp.~11--12.
+See also \href{https://arxiv.org/pdf/2611.39620v2}{v2},
+Eq.~(19), p.~4 and Sec.~V, p.~12.
+\bibitem{MM} S. Moudgalya and O. I. Motrunich,
+\emph{Hilbert Space Fragmentation and Commutant Algebras},
+\href{https://doi.org/10.1103/PhysRevX.12.011050}{Phys. Rev. X \textbf{12}, 011050 (2022)}.
+Page references use \href{https://arxiv.org/pdf/2108.10324v2}{arXiv:2108.10324v2}.
+\bibitem{BKD} C. H. Baldwin, A. Kalev and I. H. Deutsch,
+\emph{Quantum process tomography of unitary and near-unitary maps},
+\href{https://arxiv.org/pdf/1404.2877v1}{arXiv:1404.2877v1} (2014), p.~5.
+\bibitem{MK} K. Mayer and E. Knill,
+\emph{Quantum Process Fidelity Bounds from Sets of Input States},
+\href{https://arxiv.org/pdf/1805.04491v1}{arXiv:1805.04491v1} (2018), p.~8.
+\bibitem{PK} P. Padmanabhan and V. Korepin,
+\emph{A Universal Algebraic Construction of Hilbert-Space Fragmentation},
+\href{https://arxiv.org/pdf/2611.19470v1}{arXiv:2611.19470v1} (2026), pp.~9, 21.
+\bibitem{CN} L. Caha and D. Nagaj,
+\emph{The pair-flip model: a very entangled translationally invariant spin chain},
+\href{https://arxiv.org/pdf/1805.07168v1}{arXiv:1805.07168v1} (2018), p.~12.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 77282,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "005bf7b38dc70f6fb68fa9b54288c7786d6322d277acd4040c441c5772f2a474",
+      "sha256": "005bf7b38dc70f6fb68fa9b54288c7786d6322d277acd4040c441c5772f2a474"
+    },
+    "source": {
+      "bytes": 8743,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "6fbb206dfe3718a66aa5fd903a2c0c73f629fb000fc5d387418ca2d98f4d3699",
+      "sha256": "6fbb206dfe3718a66aa5fd903a2c0c73f629fb000fc5d387418ca2d98f4d3699"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the question of Maity, Padmanabhan and Korepin (arXiv:2611.39620v1, Sec. V, pp. 11–12) affirmatively by constructing a strongly fragmented spin-1 chain for which one fixed on-site similarity makes the bond *-algebra full at every length L ≥ 2. Before the transformation the largest sector has dimension binomial(L, floor(L/2)) for L ≥ 3. We give a finite rank test for arbitrary bonds. For bonds with one Jordan block per eigenvalue, complete removal at all lengths starting at two is possible exactly when the bond fails to commute with the site flip.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Quantum/SpinChains/MaitySimilarity.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 77282,
+      "sha256": "005bf7b38dc70f6fb68fa9b54288c7786d6322d277acd4040c441c5772f2a474",
+      "url": "/api/v1/collected-papers/maity-padmanabhan-korepin-2026-removal-of-fragmentation/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T07:28:11.040096836Z",
+    "record": "maity-padmanabhan-korepin-2026-removal-of-fragmentation",
+    "repository_name": "10.5281-zenodo.25476187-removing-orthogonal-fragmentation-by-on-site-similarity-an-answer-to-maity",
+    "source": {
+      "bytes": 8743,
+      "sha256": "6fbb206dfe3718a66aa5fd903a2c0c73f629fb000fc5d387418ca2d98f4d3699",
+      "url": "/api/v1/collected-papers/maity-padmanabhan-korepin-2026-removal-of-fragmentation/files/source?version=2"
+    },
+    "title": "Removing orthogonal fragmentation by on-site similarity: An answer to Maity, Padmanabhan and Korepin",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T07:28:11.040096836Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "maity-padmanabhan-korepin-2026-removal-of-fragmentation"
+  }
+}

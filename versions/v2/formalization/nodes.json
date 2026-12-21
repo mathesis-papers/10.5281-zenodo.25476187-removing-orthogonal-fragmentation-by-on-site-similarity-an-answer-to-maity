@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Quantum/SpinChains/MaitySimilarity.lean"
+      },
+      "lineage": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "maity-padmanabhan-korepin-2026-removal-of-fragmentation",
+      "scope": "in_scope",
+      "statement": "On the open spin-1 chain of length $L\\ge2$, the Hermitian bond $h$ displayed above gives at least $2^L$ pairwise\northogonal sectors and every sector has dimension at most $2^L$. The largest\ndimension is $1$ for $L=2$ and $\\binom{L}{\\lfloor L/2\\rfloor}$ for $L\\ge3$.\nFor the displayed on-site map $G$, $\\mathcal B_L(h^G)=\\operatorname{End}((\\mathbb C^3)^{\\otimes L})$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Removing orthogonal fragmentation by on-site similarity: An answer to Maity, Padmanabhan and Korepin",
+      "toolchain": null,
+      "version": 2,
+      "work": "maity-padmanabhan-korepin-2026-removal-of-fragmentation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Quantum/SpinChains/MaitySimilarity.lean"
+      },
+      "lineage": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "maity-padmanabhan-korepin-2026-removal-of-fragmentation",
+      "scope": "in_scope",
+      "statement": "On the spin-1 ring of length $L\\ge3$ with the bond $h$ of Section~2\nand the additional ordered edge $(L,1)$, there are at least $2^L$\northogonal sectors. The largest dimension is $\\binom{L}{L/2}$ for\neven $L$ and $2^{L-1}$ for odd $L$. The bond $h^G$ of Section~2\ngenerates the full ring algebra with its translates and their adjoints.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Removing orthogonal fragmentation by on-site similarity: An answer to Maity, Padmanabhan and Korepin",
+      "toolchain": null,
+      "version": 2,
+      "work": "maity-padmanabhan-korepin-2026-removal-of-fragmentation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:2:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Quantum/SpinChains/MaitySimilarity.lean"
+      },
+      "lineage": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "maity-padmanabhan-korepin-2026-removal-of-fragmentation",
+      "scope": "in_scope",
+      "statement": "Let $b$ be any complex matrix on $W\\otimes W$, $W=\\mathbb C^d$, $d\\ge2$.\nFor a Hermitian $A$ on $W$, put $M=A\\otimes A$ and define on pairs\nof complex $d^2$-square matrices the complex linear map\n\\[\n T_A(X,Y)=([X,b],[Y,b^\\dagger],MX-YM),\\qquad [X,b]=Xb-bX.\n\\]\nSome invertible on-site $G$ makes the open bond $*$-algebra of\n$(G\\otimes G)b(G\\otimes G)^{-1}$ full at every length $L\\ge2$\nif and only if $T_A$ has rank $2d^4-1$ over the rational function field\nover $\\mathbb C$ in the $d^2$ real coordinates of $A$.\nIn that case the successful $G$ form an open dense set in\n$\\mathrm{GL}_d(\\mathbb C)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Removing orthogonal fragmentation by on-site similarity: An answer to Maity, Padmanabhan and Korepin",
+      "toolchain": null,
+      "version": 2,
+      "work": "maity-padmanabhan-korepin-2026-removal-of-fragmentation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Quantum/SpinChains/MaitySimilarity.lean"
+      },
+      "lineage": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "maity-padmanabhan-korepin-2026-removal-of-fragmentation",
+      "scope": "in_scope",
+      "statement": "Let $b$ on $\\mathbb C^d\\otimes\\mathbb C^d$, $d\\ge2$, have one Jordan\nblock per distinct eigenvalue. There exists an invertible $G$ making the bond\n$*$-algebra of $(G\\otimes G)b(G\\otimes G)^{-1}$ full at every open\nlength $L\\ge2$ if and only if $bF\\ne Fb$, where $F(x\\otimes y)=y\\otimes x$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Removing orthogonal fragmentation by on-site similarity: An answer to Maity, Padmanabhan and Korepin",
+      "toolchain": null,
+      "version": 2,
+      "work": "maity-padmanabhan-korepin-2026-removal-of-fragmentation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Quantum/SpinChains/MaitySimilarity.lean"
+      },
+      "lineage": "collected:maity-padmanabhan-korepin-2026-removal-of-fragmentation:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "maity-padmanabhan-korepin-2026-removal-of-fragmentation",
+      "scope": "in_scope",
+      "statement": "For a two-site bond $b$ on $\\mathbb C^d\\otimes\\mathbb C^d$, $d\\ge2$,\nif $\\dim\\ker(b-\\lambda I)>d^2/2$ for some $\\lambda$, no uniform\non-site similarity gives fullness at all open lengths $L\\ge2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Removing orthogonal fragmentation by on-site similarity: An answer to Maity, Padmanabhan and Korepin",
+      "toolchain": null,
+      "version": 2,
+      "work": "maity-padmanabhan-korepin-2026-removal-of-fragmentation"
+    }
+  ]
+}
